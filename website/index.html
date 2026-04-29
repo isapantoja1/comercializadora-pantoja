@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comercializadora Pantoja Benavides S.A.S | Autopartes Línea Pesada</title>
+    <meta name="description" content="Importadores directos de autopartes para línea pesada. Soluciones rápidas, stock inmediato y respaldo técnico.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <!-- WhatsApp Hub Modal -->
+    <div class="wa-modal-overlay" id="waModalOverlay">
+        <div class="wa-modal">
+            <h3>Contactar a un Asesor <span class="wa-close" id="closeWaModal">&times;</span></h3>
+            <p style="font-size: 0.95rem; margin-bottom: 1.5rem;">Por favor, elige el asesor de tu preferencia para cotizar o solicitar disponibilidad inmediata.</p>
+            <div class="wa-agent-list">
+                <a href="https://wa.me/573152834106?text=Hola,%20estoy%20interesado%20en%20sus%20repuestos" target="_blank" class="wa-agent">
+                    📞 Asesor de Ventas 1 <span>+57 315 283 4106</span>
+                </a>
+                <a href="https://wa.me/573174321968?text=Hola,%20estoy%20interesado%20en%20sus%20repuestos" target="_blank" class="wa-agent">
+                    📞 Asesor de Ventas 2 <span>+57 317 432 1968</span>
+                </a>
+                <a href="https://wa.me/573183381310?text=Hola,%20estoy%20interesado%20en%20sus%20repuestos" target="_blank" class="wa-agent">
+                    📞 Asesor de Ventas 3 <span>+57 318 338 1310</span>
+                </a>
+                <a href="https://wa.me/573165286640?text=Hola,%20estoy%20interesado%20en%20sus%20repuestos" target="_blank" class="wa-agent">
+                    📞 Especialista Técnico <span>+57 316 528 6640</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">PANTOJA <span>BENAVIDES</span></div>
+        <a href="#" class="btn btn-outline open-wa-modal">Cotizar por WhatsApp</a>
+    </header>
+
+    <!-- Float WA -->
+    <a href="#" class="float-wa open-wa-modal" aria-label="WhatsApp">📞</a>
+
+    <!-- Section 1: HERO -->
+    <section class="hero section-light">
+        <div class="container fade-in">
+            <h1>Un camión varado es dinero perdido. <br>Pon tu flota a producir HOY.</h1>
+            <h2 class="hero-subtitle">Repuestos urgentes para tractomulas, volquetas y camiones. Como importadores directos te garantizamos disponibilidad inmediata y el mejor precio del mercado. Sin excusas.</h2>
+            <a href="#" class="btn btn-large open-wa-modal" style="max-width: 400px; margin-bottom: 2rem;">🚑 Solicitar Repuestos Urgentemente</a>
+            
+            <div class="grid-3" style="gap: 1rem; margin-top: 2rem;">
+                <div style="background: var(--bg-surface); padding: 1rem; border-left: 4px solid var(--primary-red); font-weight: bold; border-radius: 4px;">✅ Importadores Directos</div>
+                <div style="background: var(--bg-surface); padding: 1rem; border-left: 4px solid var(--primary-red); font-weight: bold; border-radius: 4px;">✅ Stock de Alta Rotación Inmediato</div>
+                <div style="background: var(--bg-surface); padding: 1rem; border-left: 4px solid var(--primary-red); font-weight: bold; border-radius: 4px;">✅ Despachos Rápidos / Domicilio</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 2: VEHICLE NAVIGATION & CATALOG -->
+    <section id="catalog" class="section-surface pt-5 pb-5">
+        <div class="container fade-in">
+            <div style="text-align: center; margin-bottom: 2rem;">
+                <h2>Catálogo de <span>Autopartes Pesadas</span></h2>
+                <p>Navega nuestro inventario diseñado para garantizar la continuidad operativa de tus equipos.</p>
+            </div>
+
+            <!-- Vehicle Tabs -->
+            <div class="vehicle-tabs fade-in">
+                <button class="tab-btn active" data-filter="all">Ver Todos</button>
+                <button class="tab-btn" data-filter="tractomula">Tractomulas</button>
+                <button class="tab-btn" data-filter="volqueta">Volquetas</button>
+                <button class="tab-btn" data-filter="camion">Camiones</button>
+            </div>
+
+            <!-- Product Grid -->
+            <div class="grid-3">
+                <!-- Product 1 -->
+                <div class="product-card fade-in" data-vehicle="tractomula">
+                    <img src="assets/catalogo_hojas_resorte.png" alt="Hojas de resorte" class="product-img">
+                    <div class="product-info">
+                        <span class="product-category">Suspensión</span>
+                        <h3 class="product-title">Hojas de Resorte Premium</h3>
+                        <div>
+                            <span class="badge-brand">✨ Marca Propia Pantoja</span>
+                        </div>
+                        <p class="product-desc">Máxima torsión garantizada para transporte de carga extra pesada. Cero fracturas, vida prolongada.</p>
+                        <a href="#" class="btn btn-outline open-wa-modal" style="width: 100%;">Cotizar Precio</a>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card fade-in" data-vehicle="tractomula">
+                    <img src="assets/promo_2.png" alt="Sistemas de Freno" class="product-img">
+                    <div class="product-info">
+                        <span class="product-category">Sistemas de Freno</span>
+                        <h3 class="product-title">Frenos Neumáticos y Campanas</h3>
+                        <div>
+                            <span class="badge-import">🌍 Importación Directa</span>
+                        </div>
+                        <p class="product-desc">Fricción controlada y rápida disipación térmica para descensos críticos en topografía agresiva.</p>
+                        <a href="#" class="btn btn-outline open-wa-modal" style="width: 100%;">Ver Disponibilidad</a>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card fade-in" data-vehicle="volqueta">
+                    <img src="assets/promo_1.png" alt="Rodamientos" class="product-img">
+                    <div class="product-info">
+                        <span class="product-category">Rodamientos</span>
+                        <h3 class="product-title">Rodamientos de Alta Tensión</h3>
+                        <div>
+                            <span class="badge-import">🌍 Importación Directa</span>
+                        </div>
+                        <p class="product-desc">Ajuste milimétrico avanzado y sellos resistentes a abrasión. Rendimiento ininterrumpido.</p>
+                        <a href="#" class="btn btn-outline open-wa-modal" style="width: 100%;">Solicitar Cotización</a>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card fade-in" data-vehicle="camion">
+                    <div class="product-img" style="background:#eee; display:flex; align-items:center; justify-content:center; color:#999;">[Imagen Referencial]</div>
+                    <div class="product-info">
+                        <span class="product-category">Componentes Eléctricos</span>
+                        <h3 class="product-title">Sensores y Ejes Eléctricos</h3>
+                        <div>
+                            <span class="badge-import">🌍 Importación Directa</span>
+                        </div>
+                        <p class="product-desc">Componentes vitales para monitoreo de sistemas críticos y control de fluidos en camiones.</p>
+                        <a href="#" class="btn btn-outline open-wa-modal" style="width: 100%;">Cotizar Referencia</a>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card fade-in" data-vehicle="tractomula">
+                    <div class="product-img" style="background:#eee; display:flex; align-items:center; justify-content:center; color:#999;">[Imagen Referencial]</div>
+                    <div class="product-info">
+                        <span class="product-category">Sistemas de Escape</span>
+                        <h3 class="product-title">Tubos y Punteras de Escape</h3>
+                        <div>
+                            <span class="badge-brand">✨ Marca Propia Pantoja</span>
+                        </div>
+                        <p class="product-desc">Acero inoxidable de alto grosor. Máxima durabilidad ante gases corrosivos y altísimas temperaturas.</p>
+                        <a href="#" class="btn btn-outline open-wa-modal" style="width: 100%;">Cotizar Precio</a>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card fade-in" data-vehicle="volqueta">
+                    <div class="product-img" style="background:#eee; display:flex; align-items:center; justify-content:center; color:#999;">[Imagen Referencial]</div>
+                    <div class="product-info">
+                        <span class="product-category">Transmisión</span>
+                        <h3 class="product-title">Ratches y Crucetas Heavy Duty</h3>
+                        <div>
+                            <span class="badge-import">🌍 Importación Directa</span>
+                        </div>
+                        <p class="product-desc">Elementos críticos de recambio. Tolerancia a impactos masivos en caja durante operaciones logísticas pesadas.</p>
+                        <a href="#" class="btn btn-outline open-wa-modal" style="width: 100%;">Ver Disponibilidad</a>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div style="text-align: center; margin-top: 4rem;">
+                <a href="#" class="btn btn-large open-wa-modal" style="margin: 0 auto; max-width: 400px;">Ver Catálogo Completo</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BRANDS WE WORK WITH -->
+    <section class="brands-banner">
+        <div class="container fade-in">
+            <h3 style="margin-bottom: 2rem; color: var(--text-secondary);">Manejamos Productos Originales y Homologados Premium:</h3>
+            <div class="brands-container">
+                <div class="brand-item">MERITOR</div>
+                <div class="brand-item">BENDIX</div>
+                <div class="brand-item">EATON FULLER</div>
+                <div class="brand-item">CUMMINS</div>
+                <div class="brand-item">DANA SPICER</div>
+                <div class="brand-item" style="color:var(--primary-red);">PANTOJA BENAVIDES (Línea Propia)</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Section 3: SERVICES (Complementary Support) -->
+    <section class="section-light">
+        <div class="container fade-in">
+            <div class="grid-2">
+                <div class="card-img-wrapper" style="margin:0; height: 100%; border-radius: 8px;">
+                    <img src="assets/taller_generado.png" alt="Taller de Soporte Pantoja" style="height: 100%; object-fit: cover; border-radius: 8px;">
+                </div>
+                <div>
+                    <h2>Soporte Técnico e <span>Instalación Especializada</span></h2>
+                    <p>La venta del repuesto es solo la mitad del trabajo. Contamos con nuestro propio taller para complementar tu compra con <strong>instalaciones guiadas por expertos</strong>.</p>
+                    <ul class="check-list">
+                        <li><strong>Instalación Integral:</strong> Compras el producto, nosotros lo montamos de inmediato.</li>
+                        <li><strong>Mantenimiento en Suspensión y Soldadura:</strong> Refuerzo estructural y reparaciones contundentes.</li>
+                        <li><strong>Torno y Prensa:</strong> Ajustes precisos que evitan buscar terceros.</li>
+                        <li><strong>Airología Avanzada:</strong> Calibración neumática de nuestros sistemas de freno.</li>
+                    </ul>
+                    <a href="#" class="btn open-wa-modal" style="margin-top: 2rem;">🗓️ Solicitar Instalación en Taller</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PAYMENT METHODS -->
+    <section class="payment-section section-surface pb-5 pt-5">
+        <div class="container fade-in">
+            <h2>Facilidad Transaccional para <span>Grandes Flotas</span></h2>
+            <p>Sabemos que la operatividad no puede frenarse por protocolos lentos. Contamos con múltiples medios de pago corporativos y personales.</p>
+            <div class="payment-icons">
+                <div class="payment-box">💳 Tarjetas Crédito/Débito</div>
+                <div class="payment-box">🏦 Transferencias (Bancolombia, BBVA, Davivienda, B. de Bogotá)</div>
+                <div class="payment-box">📲 Código QR</div>
+                <div class="payment-box">📠 Datáfono (POS)</div>
+                <div class="payment-box">💵 Efectivo</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section-light" style="padding-top: 6rem; padding-bottom: 6rem; text-align: center;">
+        <div class="container fade-in">
+            <h1 style="color: var(--primary-red);">EL TIEMPO DE INACTIVIDAD ES DINERO PERDIDO.</h1>
+            <p style="font-size: 1.3rem; max-width: 800px; margin: 0 auto 3rem;">Acelera la recuperación de tus tractomulas, volquetas y camiones con los verdaderos importadores directos. Cotiza con nosotros y evita a los intermediarios que encarecen tu operación.</p>
+            <a href="#" class="btn btn-large open-wa-modal" style="display: inline-block; max-width: 600px;">🚀 Hablar con un Asesor Ahora</a>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <h3 style="color: #fff; margin-bottom: 1rem; font-family: var(--font-heading);">COMERCIALIZADORA PANTOJA BENAVIDES S.A.S.</h3>
+            <p><strong>📍 Sedes en Villavicencio y Villanueva</strong></p>
+            <p>Central de Atención VIP: <strong>316 528 6640</strong> | compantojabenavides@hotmail.com</p>
+            <p style="margin-top: 2rem; font-size: 0.9rem;">&copy; 2026 Comercializadora Pantoja Benavides S.A.S. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

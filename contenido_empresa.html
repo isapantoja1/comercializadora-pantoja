@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comercializadora Pantoja Benavides</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Roboto', sans-serif;
+        }
+
+        body {
+            width: 1080px;
+            height: 1080px;
+            background: linear-gradient(135deg, #e0e0e0 0%, #ffffff 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .container {
+            width: 1080px;
+            height: 1080px;
+            background-color: #ffffff;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .header {
+            background-color: #e60000; /* Red */
+            color: #ffffff;
+            padding: 50px 60px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .header h1 {
+            font-size: 58px;
+            font-weight: 900;
+            text-transform: uppercase;
+            line-height: 1;
+            letter-spacing: -1px;
+        }
+
+        .header h2 {
+            font-size: 30px;
+            font-weight: 400;
+            opacity: 0.95;
+            line-height: 1.3;
+        }
+
+        .hero-images {
+            display: flex;
+            flex: 1;
+            padding: 40px 60px;
+            gap: 30px;
+            background: linear-gradient(to bottom, #d3d3d3 0%, #f0f0f0 100%); /* Metallic gray */
+            position: relative;
+        }
+
+        /* Diagonal overlay for aesthetic */
+        .overlay {
+            position: absolute;
+            top: 0; right: 0; bottom: 0; left: 0;
+            background: linear-gradient(45deg, transparent 40%, rgba(255,255,255,0.4) 100%);
+            pointer-events: none;
+        }
+
+        .img-wrapper {
+            flex: 1;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 6px solid #ffffff;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+            position: relative;
+            z-index: 2;
+            background: #ffffff;
+        }
+        
+        .img-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .content {
+            padding: 50px 60px;
+            background: #ffffff;
+            display: flex;
+            flex-direction: column;
+            gap: 35px;
+            z-index: 2;
+        }
+
+        .intro-text {
+            font-size: 30px;
+            line-height: 1.4;
+            color: #333333;
+            border-left: 8px solid #e60000;
+            padding-left: 20px;
+        }
+
+        .intro-text strong {
+            color: #e60000;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 26px;
+            font-weight: 700;
+            color: #1a1a1a;
+            background: #f9f9f9;
+            padding: 15px 20px;
+            border-radius: 8px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .icon {
+            color: #e60000;
+            font-size: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .footer {
+            background-color: #333333; /* Dark solid gray */
+            color: #ffffff;
+            padding: 35px 60px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: relative;
+            z-index: 2;
+        }
+
+        .contact {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            font-size: 32px;
+            font-weight: 900;
+            color: #ffffff;
+        }
+
+        .social {
+            text-align: right;
+            font-size: 22px;
+            color: #cccccc;
+            line-height: 1.4;
+        }
+        
+        .social strong {
+            color: #ffffff;
+            font-size: 24px;
+        }
+        
+        /* Decorative circle */
+        .decor {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: #e60000;
+            border-radius: 50%;
+            top: -200px;
+            right: -150px;
+            opacity: 0.05;
+            z-index: 0;
+            pointer-events: none;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="decor"></div>
+        <div class="header">
+            <h1>Comercializadora<br>Pantoja Benavides S.A.S.</h1>
+            <h2>Especialistas en autopartes y mantenimiento<br>para camiones, volquetas y tractomulas.</h2>
+        </div>
+        
+        <div class="hero-images">
+            <div class="overlay"></div>
+            <div class="img-wrapper">
+                <img src="/Users/isabela/.gemini/antigravity/brain/6e0405c8-7495-4d8a-89e5-fb97a76a080a/camion_dinamico_1776887453146.png" alt="Instalaciones">
+            </div>
+            <div class="img-wrapper">
+                <img src="/Users/isabela/.gemini/antigravity/brain/6e0405c8-7495-4d8a-89e5-fb97a76a080a/taller_autopartes_1776887468044.png" alt="Repuestos y autopartes">
+            </div>
+        </div>
+
+        <div class="content">
+            <div class="intro-text">
+                Solución integral para mantener tu <strong>flota operativa sin interrupciones</strong>. Expertos confiables y orientados a resultados.
+            </div>
+            <div class="features">
+                <div class="feature-item">
+                    <span class="icon">➔</span> Importadores directos
+                </div>
+                <div class="feature-item">
+                    <span class="icon">➔</span> Stock amplio y constante
+                </div>
+                <div class="feature-item">
+                    <span class="icon">➔</span> Repuestos e instalación
+                </div>
+                <div class="feature-item">
+                    <span class="icon">➔</span> Atención en sitio
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <div class="contact">
+                <span>📞</span> 316 528 6640
+            </div>
+            <div class="social">
+                <strong>📍 Villavicencio y Villanueva</strong><br>
+                IG: @compantojabenavides
+            </div>
+        </div>
+    </div>
+</body>
+</html>
